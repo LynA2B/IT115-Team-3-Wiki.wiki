@@ -1,3 +1,3 @@
 # TABLE OF CONTENTS
-## Popular Operating Systems: Apple [Link to Existing Page](./<pageName>)
+## Popular Operating Systems: Mac OS [Link to Existing Page](./<pageName>)
 ## Artificial Intelligence [Link to Existing Page](./<pageName>)
