@@ -1,0 +1,6 @@
+**Artificial Intelligence**
+
+Artificial Intelligence (AI) is a set of technologies that allows for higher machine learning, and functional intelligence to help aid society. Some of these technologies can be programmed and then fed information such as language or search queries. Others can learn from assisting human users in day-to-day tasks.
+Historical Artificial Intelligence in the video game industry meant behaviors of Non-Playing Characters, otherwise known as NPCs. Early instances of machine learning was a villager in a popular role playing game getting attacked by the player character during development. The villager was supposed to attack the player back with it’s fists or available weapon, yet it ran away into a building. The Villager then ran back outside with a sword and attacked the player. What happened was all NPC had a purse of money, and this NPC ran to a nearby weapon shop, purchased a sword, and returned to attack a player.
+This wasn’t an intentional outcome, and although explainable instances like this show the ability of a program to learn and exceed expectations of programmers.
+Returning to modern day AI, it can translate languages, and learn from it’s user’s dialect and idioms. It can also create artwork, with detailed or minimal instruction. It can help with learning of various subject, and much more. 
